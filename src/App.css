@@ -1,0 +1,278 @@
+/* ---------- Общие настройки ---------- */
+.page {
+  min-height: 100vh;
+  padding: 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* ---------- Шапка ---------- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px 32px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s;
+  margin-right: 50px;
+}
+
+.nav-links a:hover {
+  color: #1A3C34;
+}
+
+.btn-dark {
+  background: #2C4F44;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-dark:hover {
+  background: #1f3a32;
+}
+
+/* ---------- Основной блок ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+/* Левая карточка */
+.hero-card {
+  background: #2C4F44;
+  border-radius: 48px;
+  padding: 48px;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(44, 79, 68, 0.2);
+}
+
+.hero-card::after {
+  content: '';
+  position: absolute;
+  bottom: -80px;
+  right: -80px;
+  width: 260px;
+  height: 260px;
+  background: #fff;
+  opacity: 0.05;
+  border-radius: 50%;
+  filter: blur(30px);
+}
+
+.hero-number {
+  font-size: 56px;
+  font-weight: 800;
+  color: #fff;
+}
+
+.hero-label {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+/* Правая часть */
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 16px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #5A7D6E;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.hero-title {
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #1A3C34;
+  margin-bottom: 24px;
+}
+
+.hero-text {
+  font-size: 17px;
+  color: #7a7a7a;
+  max-width: 480px;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn-light {
+  background: #A8C69F;
+  color: #1A3C34;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  box-shadow: 0 2px 8px rgba(168, 198, 159, 0.4);
+}
+
+.btn-light:hover {
+  background: #98b88f;
+}
+
+.dots {
+  display: flex;
+  gap: 16px;
+  margin-left: 8px;
+}
+
+.dot-box {
+  width: 100px;
+  height: 64px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.dot-box:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.dot {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.dot-light {
+  background: #A8C69F;
+}
+
+.dot-dark {
+  background: #1A3C34;
+}
+
+/* ---------- Нижние карточки ---------- */
+.bottom-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.bottom-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  transition: box-shadow 0.2s;
+  cursor: default;
+}
+
+.bottom-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.bottom-id {
+  font-size: 14px;
+  font-weight: 700;
+  color: #aaa;
+}
+
+.bottom-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1A3C34;
+}
+
+/* ---------- Номер варианта ---------- */
+.variant {
+  text-align: right;
+  margin-top: 24px;
+  font-size: 12px;
+  color: #999;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* ---------- Адаптивность ---------- */
+@media (max-width: 1024px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .hero-card {
+    min-height: 320px;
+  }
+  .hero-title {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav-links {
+    gap: 16px;
+  }
+  .bottom-cards {
+    grid-template-columns: 1fr;
+  }
+  .hero-title {
+    font-size: 32px;
+  }
+}

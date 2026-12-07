@@ -1,3 +1,6 @@
+Вот **одним полотном** — копируйте всё целиком, без разрывов:
+
+```markdown
 # Botanica — React Layout
 
 Макет лендинга «Botanica» на React + Vite с маршрутизацией между разделами.
@@ -13,22 +16,32 @@
 ```bash
 git clone https://github.com/Karimsfiles2/botanica-window.git
 cd botanica-app
+```
 
+## Установка зависимостей
 
-Установка зависимостей
-bash
+```bash
 npm install
-Запуск (dev)
-bash
+```
+
+## Запуск (dev)
+
+```bash
 npm run dev
+```
+
 Откройте http://localhost:5173
 
-Сборка (production)
-bash
+## Сборка (production)
+
+```bash
 npm run build
 npm run preview
-Структура проекта
-text
+```
+
+## Структура проекта
+
+```
 src/
 ├── components/     # Переиспользуемые UI-компоненты
 │   ├── Navbar.jsx
@@ -51,3 +64,32 @@ src/
 ├── App.jsx         # Роутинг
 ├── main.jsx        # Точка входа + BrowserRouter
 └── index.css       # Базовые стили + шрифт Manrope
+```
+
+## Маршруты
+
+| Путь | Раздел |
+|---|---|
+| `/` | Главная |
+| `/garden` | Сад |
+| `/plants` | Растения |
+| `/tips` | Советы |
+| `/gallery` | Галерея |
+| `/shop` | Магазин |
+
+## Скрипты
+
+| Команда | Что делает |
+|---|---|
+| `npm run dev` | Запуск dev-сервера (Vite) |
+| `npm run build` | Production-сборка в `dist/` |
+| `npm run preview` | Локальный просмотр production-сборки |
+| `npm run lint` | Проверка кода ESLint |
+
+## Метрики
+
+См. [METRICS.md](./METRICS.md)
+```
+
+
+```

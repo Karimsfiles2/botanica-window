@@ -1,0 +1,38 @@
+.hero-card {
+  background: #2C4F44;
+  border-radius: 48px;
+  padding: 48px;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(44, 79, 68, 0.2);
+}
+
+.hero-card::after {
+  content: '';
+  position: absolute;
+  bottom: -80px;
+  right: -80px;
+  width: 260px;
+  height: 260px;
+  background: #fff;
+  opacity: 0.05;
+  border-radius: 50%;
+  filter: blur(30px);
+}
+
+.hero-number {
+  font-size: 56px;
+  font-weight: 800;
+  color: #fff;
+}
+
+.hero-label {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 1px;
+}

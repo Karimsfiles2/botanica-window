@@ -1,0 +1,95 @@
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 16px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #5A7D6E;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.hero-title {
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #1A3C34;
+  margin-bottom: 24px;
+}
+
+.hero-text {
+  font-size: 17px;
+  color: #7a7a7a;
+  max-width: 480px;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn-light {
+  background: #A8C69F;
+  color: #1A3C34;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  box-shadow: 0 2px 8px rgba(168, 198, 159, 0.4);
+}
+
+.btn-light:hover {
+  background: #98b88f;
+}
+
+.dots {
+  display: flex;
+  gap: 16px;
+  margin-left: 8px;
+}
+
+.dot-box {
+  width: 64px;
+  height: 64px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.dot-box:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.dot {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.dot-light { background: #A8C69F; }
+.dot-dark { background: #1A3C34; }
+
+@media (max-width: 1024px) {
+  .hero-title { font-size: 42px; }
+}
+
+@media (max-width: 768px) {
+  .hero-title { font-size: 32px; }
+}

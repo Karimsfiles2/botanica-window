@@ -1,0 +1,26 @@
+.bottom-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  transition: box-shadow 0.2s;
+}
+
+.bottom-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.bottom-id {
+  font-size: 14px;
+  font-weight: 700;
+  color: #aaa;
+}
+
+.bottom-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1A3C34;
+}
